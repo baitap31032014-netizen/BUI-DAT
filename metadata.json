@@ -1,0 +1,6 @@
+{
+  "name": "GVCN 360",
+  "description": "Trợ lý số cho Giáo viên Chủ nhiệm - Quản lý học sinh, điểm danh, thi đua, vòng quay, hoạt động lớp và báo cáo tổng hợp",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
